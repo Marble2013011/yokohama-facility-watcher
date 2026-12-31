@@ -1,1 +1,1 @@
-{"runDate": "2027-01-01", "additions": [], "probe": {"facility": "三ツ沢公園", "date": "2027-01-11", "from": "13:00", "to": "15:00", "courts": [9]}}
+{"runDate": "2027-01-01", "additions": [], "probe": {"facility": "三ツ沢公園", "date": "2027-01-11", "from": "13:00", "to": "15:00", "courts": [9]}, "newLanes": [{"facility": "都田公園", "date": "2027-01-09", "from": "13:00", "to": "15:00", "courts": [2]}]}
